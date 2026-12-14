@@ -1,0 +1,10 @@
+#include "get_next_line.h"
+
+char	*get_next_line(int fd)
+{
+	static char	*stash;
+
+	(void)fd;
+	(void)stash;
+	return (NULL);
+}
